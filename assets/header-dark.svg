@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" fill="none" role="img" aria-label="yehshune / shu — Path of Exile Tools">
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="958" height="174" rx="3.5" />
+    </clipPath>
+    <clipPath id="gear-clip-dark">
+      <path d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z" />
+    </clipPath>
+    <mask id="gear-mask-dark">
+      <rect width="512" height="512" fill="#ffffff" />
+      <path d="M 128 256 A 128 128 0 1 1 194 368 L 194 490 L 128 490 Z" fill="#000000" />
+      <circle cx="256" cy="256" r="62" fill="#ffffff" />
+    </mask>
+  </defs>
+
+  <!-- Ledger base -->
+  <rect x="0.5" y="0.5" width="959" height="175" rx="4" fill="#14120f" stroke="#2c261e" />
+  <!-- Brass top accent bar -->
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="0" y="1" width="220" height="2" fill="#c29a5b" />
+    <rect x="220" y="1" width="740" height="1" fill="#262119" />
+  </g>
+
+  <!-- Left emblem well -->
+  <rect x="34" y="42" width="92" height="92" rx="4" fill="#1b1814" stroke="#2f281f" />
+  <g transform="translate(46, 54) scale(0.1328125)" mask="url(#gear-mask-dark)">
+    <path d="M 195.07 36.29 A 228.0 228.0 0 0 1 316.93 36.29 L 322.09 69.36 A 198.0 198.0 0 0 1 341.24 77.29 L 368.27 57.56 A 228.0 228.0 0 0 1 454.44 143.73 L 434.71 170.76 A 198.0 198.0 0 0 1 442.64 189.91 L 475.71 195.07 A 228.0 228.0 0 0 1 475.71 316.93 L 442.64 322.09 A 198.0 198.0 0 0 1 434.71 341.24 L 454.44 368.27 A 228.0 228.0 0 0 1 368.27 454.44 L 341.24 434.71 A 198.0 198.0 0 0 1 322.09 442.64 L 316.93 475.71 A 228.0 228.0 0 0 1 195.07 475.71 L 189.91 442.64 A 198.0 198.0 0 0 1 170.76 434.71 L 143.73 454.44 A 228.0 228.0 0 0 1 57.56 368.27 L 77.29 341.24 A 198.0 198.0 0 0 1 69.36 322.09 L 36.29 316.93 A 228.0 228.0 0 0 1 36.29 195.07 L 69.36 189.91 A 198.0 198.0 0 0 1 77.29 170.76 L 57.56 143.73 A 228.0 228.0 0 0 1 143.73 57.56 L 170.76 77.29 A 198.0 198.0 0 0 1 189.91 69.36 Z" fill="#c29a5b" />
+    <g clip-path="url(#gear-clip-dark)">
+      <path d="M 194 368 L 275 490 L 194 490 Z" fill="#000000" fill-opacity="0.25" />
+    </g>
+    <path d="M 209.96 297.53 A 62 62 0 1 1 312.04 229.47 A 62 62 0 0 0 209.96 297.53 Z" fill="#000000" fill-opacity="0.25" />
+  </g>
+
+  <!-- Main identity copy -->
+  <text x="154" y="64" fill="#c29a5b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">YEHSHUNE · PATH OF EXILE TOOLS</text>
+  <text x="154" y="102" fill="#f3ece1" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.4">shu</text>
+  <text x="218" y="101" fill="#8d8374" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">@yehshune</text>
+  <text x="154" y="131" fill="#b5ab9b" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="14">PoE 1 &amp; 2 市集工具 · 瀏覽器擴充 · 開源維護</text>
+
+  <!-- Vertical ledger divider -->
+  <line x1="664" y1="34" x2="664" y2="142" stroke="#2a241c" stroke-width="1" />
+
+  <!-- Right structured coordinates -->
+  <text x="692" y="62" fill="#8d8374" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2">FOCUS</text>
+  <text x="766" y="62" fill="#e8e0d2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">PoE 1 &amp; 2 Trade UI</text>
+
+  <text x="692" y="94" fill="#8d8374" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2">STACK</text>
+  <text x="766" y="94" fill="#e8e0d2" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript · Vue 3 · WXT</text>
+
+  <text x="692" y="126" fill="#8d8374" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2">SITE</text>
+  <text x="766" y="126" fill="#d4ae6f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600">yehshune.github.io</text>
+</svg>
